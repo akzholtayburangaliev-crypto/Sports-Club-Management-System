@@ -1,0 +1,1 @@
+CREATE DATABASE sports_club_db WITH ENCODING = 'UTF8' TEMPLATE = template0;
